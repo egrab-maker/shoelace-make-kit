@@ -5,7 +5,7 @@
 ## Import
 
 ```tsx
-import { SlTree, SlTreeItem, SlIcon } from 'shoelace-make-kit';
+import { SlTree, SlTreeItem, SlIcon } from '@stoovles/shoelace-make-kit';
 ```
 
 ## Tree Props

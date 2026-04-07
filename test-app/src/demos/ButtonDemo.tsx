@@ -1,4 +1,4 @@
-import { SlButton, SlButtonGroup, SlIconButton, SlTooltip } from 'shoelace-make-kit';
+import { SlButton, SlButtonGroup, SlIconButton, SlTooltip } from '@stoovles/shoelace-make-kit';
 
 const variants = ['default', 'primary', 'success', 'neutral', 'warning', 'danger', 'text'] as const;
 const sizes = ['small', 'medium', 'large'] as const;

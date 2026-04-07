@@ -5,7 +5,7 @@
 ## Import
 
 ```tsx
-import { SlMenu, SlMenuItem, SlMenuLabel, SlDivider, SlDropdown, SlButton } from 'shoelace-make-kit';
+import { SlMenu, SlMenuItem, SlMenuLabel, SlDivider, SlDropdown, SlButton } from '@stoovles/shoelace-make-kit';
 ```
 
 ## Menu Events

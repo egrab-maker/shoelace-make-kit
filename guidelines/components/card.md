@@ -7,7 +7,7 @@ Use `SlCard` as a content container to group related information. Cards provide 
 ## Import
 
 ```tsx
-import { SlCard } from 'shoelace-make-kit';
+import { SlCard } from '@stoovles/shoelace-make-kit';
 ```
 
 ## Props

@@ -3,7 +3,7 @@ import {
   SlCarousel, SlCarouselItem, SlImageComparer, SlSplitPanel,
   SlAnimation,
   SlButton,
-} from 'shoelace-make-kit';
+} from '@stoovles/shoelace-make-kit';
 
 export function MediaDemo() {
   const [animPlay, setAnimPlay] = useState(true);

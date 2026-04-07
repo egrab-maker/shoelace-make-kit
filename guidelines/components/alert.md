@@ -5,7 +5,7 @@
 ## Import
 
 ```tsx
-import { SlAlert, SlIcon } from 'shoelace-make-kit';
+import { SlAlert, SlIcon } from '@stoovles/shoelace-make-kit';
 ```
 
 ## Variants

@@ -1,6 +1,6 @@
 import {
   SlFormatBytes, SlFormatDate, SlFormatNumber, SlRelativeTime,
-} from 'shoelace-make-kit';
+} from '@stoovles/shoelace-make-kit';
 
 export function FormatDemo() {
   const now = new Date();

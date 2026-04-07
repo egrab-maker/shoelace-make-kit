@@ -7,7 +7,7 @@ Use `SlDialog` for modal overlays that require user attention — confirmations,
 ## Import
 
 ```tsx
-import { SlDialog } from 'shoelace-make-kit';
+import { SlDialog } from '@stoovles/shoelace-make-kit';
 ```
 
 ## Props

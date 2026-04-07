@@ -5,7 +5,7 @@
 ## Import
 
 ```tsx
-import { SlAvatar } from 'shoelace-make-kit';
+import { SlAvatar } from '@stoovles/shoelace-make-kit';
 ```
 
 ## Props

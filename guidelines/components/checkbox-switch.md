@@ -5,7 +5,7 @@ Boolean form controls.
 ## Import
 
 ```tsx
-import { SlCheckbox, SlSwitch } from 'shoelace-make-kit';
+import { SlCheckbox, SlSwitch } from '@stoovles/shoelace-make-kit';
 ```
 
 ## Checkbox

@@ -5,7 +5,7 @@
 ## Import
 
 ```tsx
-import { SlBreadcrumb, SlBreadcrumbItem, SlIcon } from 'shoelace-make-kit';
+import { SlBreadcrumb, SlBreadcrumbItem, SlIcon } from '@stoovles/shoelace-make-kit';
 ```
 
 ## Breadcrumb Item Props

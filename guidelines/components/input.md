@@ -7,7 +7,7 @@ Use `SlInput` for single-line text entry — names, emails, passwords, searches,
 ## Import
 
 ```tsx
-import { SlInput } from 'shoelace-make-kit';
+import { SlInput } from '@stoovles/shoelace-make-kit';
 ```
 
 ## Props

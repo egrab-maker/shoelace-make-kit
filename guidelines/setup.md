@@ -5,7 +5,7 @@
 In your app's entry point (e.g., `main.tsx`), import the setup module as a side-effect:
 
 ```tsx
-import 'shoelace-make-kit/setup';
+import '@stoovles/shoelace-make-kit/setup';
 ```
 
 This does three things:

@@ -7,7 +7,7 @@ Use `SlButton` for all interactive actions — form submissions, navigation, com
 ## Import
 
 ```tsx
-import { SlButton } from 'shoelace-make-kit';
+import { SlButton } from '@stoovles/shoelace-make-kit';
 ```
 
 ## Props

@@ -1,5 +1,5 @@
 import { useState, useRef } from 'react';
-import { SlAlert, SlButton, SlIcon } from 'shoelace-make-kit';
+import { SlAlert, SlButton, SlIcon } from '@stoovles/shoelace-make-kit';
 
 const variants = ['primary', 'success', 'neutral', 'warning', 'danger'] as const;
 const variantIcons: Record<string, string> = {

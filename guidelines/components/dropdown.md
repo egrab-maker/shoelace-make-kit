@@ -5,7 +5,7 @@
 ## Import
 
 ```tsx
-import { SlDropdown, SlMenu, SlMenuItem, SlMenuLabel, SlDivider, SlButton } from 'shoelace-make-kit';
+import { SlDropdown, SlMenu, SlMenuItem, SlMenuLabel, SlDivider, SlButton } from '@stoovles/shoelace-make-kit';
 ```
 
 ## Props

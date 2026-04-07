@@ -5,7 +5,7 @@ Single-selection controls.
 ## Import
 
 ```tsx
-import { SlRadioGroup, SlRadio, SlRadioButton } from 'shoelace-make-kit';
+import { SlRadioGroup, SlRadio, SlRadioButton } from '@stoovles/shoelace-make-kit';
 ```
 
 ## Radio Group (container)

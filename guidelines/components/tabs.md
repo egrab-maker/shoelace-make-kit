@@ -5,7 +5,7 @@
 ## Import
 
 ```tsx
-import { SlTabGroup, SlTab, SlTabPanel } from 'shoelace-make-kit';
+import { SlTabGroup, SlTab, SlTabPanel } from '@stoovles/shoelace-make-kit';
 ```
 
 ## Tab Group Props

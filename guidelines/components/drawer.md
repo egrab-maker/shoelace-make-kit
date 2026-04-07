@@ -5,7 +5,7 @@
 ## Import
 
 ```tsx
-import { SlDrawer, SlButton } from 'shoelace-make-kit';
+import { SlDrawer, SlButton } from '@stoovles/shoelace-make-kit';
 ```
 
 ## Props

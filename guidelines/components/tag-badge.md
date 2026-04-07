@@ -5,7 +5,7 @@ Small labeling and status components.
 ## Import
 
 ```tsx
-import { SlTag, SlBadge } from 'shoelace-make-kit';
+import { SlTag, SlBadge } from '@stoovles/shoelace-make-kit';
 ```
 
 ## Tag

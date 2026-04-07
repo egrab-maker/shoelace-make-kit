@@ -3,7 +3,7 @@ import {
   SlAvatar, SlBadge, SlTag, SlProgressBar, SlProgressRing,
   SlSpinner, SlSkeleton, SlQrCode, SlCopyButton, SlIcon,
   SlButton, SlCard, SlDetails, SlDivider,
-} from 'shoelace-make-kit';
+} from '@stoovles/shoelace-make-kit';
 
 const tagVariants = ['primary', 'success', 'neutral', 'warning', 'danger'] as const;
 const tagSizes = ['small', 'medium', 'large'] as const;

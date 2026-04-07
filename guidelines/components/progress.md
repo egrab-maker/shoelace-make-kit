@@ -5,7 +5,7 @@ Loading and progress indicators.
 ## Import
 
 ```tsx
-import { SlProgressBar, SlProgressRing, SlSpinner, SlSkeleton } from 'shoelace-make-kit';
+import { SlProgressBar, SlProgressRing, SlSpinner, SlSkeleton } from '@stoovles/shoelace-make-kit';
 ```
 
 ## Progress Bar

@@ -15,7 +15,7 @@ The approach is generalizable to **any Lit-based design system** — see [workfl
 ## What's Included
 
 ```
-shoelace-make-kit/
+@stoovles/shoelace-make-kit/
 ├── src/
 │   ├── components/      # 58 React wrapper files (one per Shoelace component)
 │   ├── index.ts          # Barrel export for all components
@@ -45,10 +45,10 @@ npm run build
 
 ```tsx
 // Entry point — load themes and icon CDN path
-import 'shoelace-make-kit/setup';
+import '@stoovles/shoelace-make-kit/setup';
 
 // Import components
-import { SlButton, SlInput, SlDialog } from 'shoelace-make-kit';
+import { SlButton, SlInput, SlDialog } from '@stoovles/shoelace-make-kit';
 
 function App() {
   return <SlButton variant="primary">Click me</SlButton>;
@@ -107,7 +107,7 @@ To use this as a Figma Make kit:
 1. Publish the package to npm (public or private registry)
 2. The `guidelines/` folder serves as the Make kit's markdown guidelines
 3. Figma Make's AI reads the guidelines to learn how to use the components
-4. The AI imports from `shoelace-make-kit` and uses components with correct props, events, and slots
+4. The AI imports from `@stoovles/shoelace-make-kit` and uses components with correct props, events, and slots
 
 ## Dark Mode
 

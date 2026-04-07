@@ -2,7 +2,7 @@ import {
   SlBreadcrumb, SlBreadcrumbItem, SlTabGroup, SlTab, SlTabPanel,
   SlMenu, SlMenuItem, SlMenuLabel, SlDivider, SlTree, SlTreeItem,
   SlIcon,
-} from 'shoelace-make-kit';
+} from '@stoovles/shoelace-make-kit';
 
 export function NavigationDemo() {
   return (

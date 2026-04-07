@@ -12,7 +12,7 @@
   "dependencies": {
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
-    "shoelace-make-kit": "file:.."
+    "@stoovles/shoelace-make-kit": "file:.."
   },
   "devDependencies": {
     "@eslint/js": "^9.39.4",

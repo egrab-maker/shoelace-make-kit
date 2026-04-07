@@ -2,7 +2,7 @@
 
 ## What this is
 
-`shoelace-make-kit` is a React component library that wraps Shoelace web components for use in React applications. All Shoelace components are available as standard React components with proper prop passing and event handling.
+`@stoovles/shoelace-make-kit` is a React component library that wraps Shoelace web components for use in React applications. All Shoelace components are available as standard React components with proper prop passing and event handling.
 
 ## Reading order
 
@@ -21,17 +21,17 @@
 
 ## How to import components
 
-All components are imported from `shoelace-make-kit`:
+All components are imported from `@stoovles/shoelace-make-kit`:
 
 ```tsx
-import { SlButton, SlInput, SlSelect, SlOption, SlDialog, SlCard, SlAlert } from 'shoelace-make-kit';
+import { SlButton, SlInput, SlSelect, SlOption, SlDialog, SlCard, SlAlert } from '@stoovles/shoelace-make-kit';
 ```
 
 58 components are available — see `components/overview.md` for the full catalog.
 
 ## Rules
 
-- ALWAYS import components from `shoelace-make-kit` — never from `@shoelace-style/shoelace` directly
+- ALWAYS import components from `@stoovles/shoelace-make-kit` — never from `@shoelace-style/shoelace` directly
 - NEVER import from `@shoelace-style/shoelace/dist/react/` — those are not used
 - ALWAYS import the setup module once in your app root (see `setup.md`)
 - ALWAYS read a component's guideline file before using it

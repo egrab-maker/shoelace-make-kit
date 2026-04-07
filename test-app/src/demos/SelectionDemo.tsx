@@ -2,7 +2,7 @@ import { useState } from 'react';
 import {
   SlSelect, SlOption, SlCheckbox, SlSwitch,
   SlRadio, SlRadioButton, SlRadioGroup, SlRating, SlDivider,
-} from 'shoelace-make-kit';
+} from '@stoovles/shoelace-make-kit';
 
 const sizes = ['small', 'medium', 'large'] as const;
 

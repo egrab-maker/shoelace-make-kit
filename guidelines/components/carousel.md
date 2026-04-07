@@ -5,7 +5,7 @@
 ## Import
 
 ```tsx
-import { SlCarousel, SlCarouselItem } from 'shoelace-make-kit';
+import { SlCarousel, SlCarouselItem } from '@stoovles/shoelace-make-kit';
 ```
 
 ## Carousel Props

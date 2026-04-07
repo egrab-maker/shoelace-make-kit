@@ -15,7 +15,7 @@ A card displaying an image, description, and action footer.
 **Components**: `SlCard`, `SlButton`, `SlRating`
 
 ```tsx
-import { SlCard, SlButton, SlRating } from 'shoelace-make-kit';
+import { SlCard, SlButton, SlRating } from '@stoovles/shoelace-make-kit';
 
 <SlCard style={{ maxWidth: '300px' }}>
   <img
@@ -41,7 +41,7 @@ A card with a title and action icon button in the header.
 **Components**: `SlCard`, `SlIconButton`
 
 ```tsx
-import { SlCard, SlIconButton } from 'shoelace-make-kit';
+import { SlCard, SlIconButton } from '@stoovles/shoelace-make-kit';
 
 <SlCard style={{ maxWidth: '400px' }}>
   <div
@@ -63,7 +63,7 @@ A modal that asks the user to confirm or cancel an action, controlled via React 
 
 ```tsx
 import { useState } from 'react';
-import { SlDialog, SlButton } from 'shoelace-make-kit';
+import { SlDialog, SlButton } from '@stoovles/shoelace-make-kit';
 
 function ConfirmDialog() {
   const [open, setOpen] = useState(false);
@@ -101,7 +101,7 @@ A dialog containing form inputs with initial focus on the first field.
 
 ```tsx
 import { useState } from 'react';
-import { SlDialog, SlInput, SlSelect, SlOption, SlButton } from 'shoelace-make-kit';
+import { SlDialog, SlInput, SlSelect, SlOption, SlButton } from '@stoovles/shoelace-make-kit';
 
 function FormDialog() {
   const [open, setOpen] = useState(false);
@@ -142,7 +142,7 @@ A dialog with extra action buttons alongside the close button.
 
 ```tsx
 import { useState } from 'react';
-import { SlDialog, SlIconButton, SlButton } from 'shoelace-make-kit';
+import { SlDialog, SlIconButton, SlButton } from '@stoovles/shoelace-make-kit';
 
 function DialogHeaderActions() {
   const [open, setOpen] = useState(false);
@@ -174,7 +174,7 @@ A drawer that slides in from any edge, used for supplementary content or setting
 
 ```tsx
 import { useState } from 'react';
-import { SlDrawer, SlButton } from 'shoelace-make-kit';
+import { SlDrawer, SlButton } from '@stoovles/shoelace-make-kit';
 
 function SlideOutPanel() {
   const [open, setOpen] = useState(false);
@@ -203,7 +203,7 @@ Stacked details panels for accordion-like grouping of related content.
 **Components**: `SlDetails`
 
 ```tsx
-import { SlDetails } from 'shoelace-make-kit';
+import { SlDetails } from '@stoovles/shoelace-make-kit';
 
 <div style={{ display: 'flex', flexDirection: 'column', gap: '0' }}>
   <SlDetails summary="Personal Information">
@@ -229,7 +229,7 @@ The standard dropdown pattern: a trigger button that opens a menu of actions.
 **Components**: `SlDropdown`, `SlButton`, `SlMenu`, `SlMenuItem`, `SlDivider`
 
 ```tsx
-import { SlDropdown, SlButton, SlMenu, SlMenuItem, SlDivider } from 'shoelace-make-kit';
+import { SlDropdown, SlButton, SlMenu, SlMenuItem, SlDivider } from '@stoovles/shoelace-make-kit';
 
 <SlDropdown>
   <SlButton slot="trigger" caret>Actions</SlButton>
@@ -254,7 +254,7 @@ A menu with labeled sections and dividers.
 **Components**: `SlMenu`, `SlMenuItem`, `SlMenuLabel`, `SlDivider`, `SlIcon`
 
 ```tsx
-import { SlMenu, SlMenuItem, SlMenuLabel, SlDivider, SlIcon } from 'shoelace-make-kit';
+import { SlMenu, SlMenuItem, SlMenuLabel, SlDivider, SlIcon } from '@stoovles/shoelace-make-kit';
 
 <SlMenu style={{ maxWidth: '200px' }}>
   <SlMenuLabel>File</SlMenuLabel>
@@ -281,7 +281,7 @@ A dropdown where items can be toggled on/off, staying open between selections.
 **Components**: `SlDropdown`, `SlButton`, `SlMenu`, `SlMenuItem`
 
 ```tsx
-import { SlDropdown, SlButton, SlMenu, SlMenuItem } from 'shoelace-make-kit';
+import { SlDropdown, SlButton, SlMenu, SlMenuItem } from '@stoovles/shoelace-make-kit';
 
 <SlDropdown stayOpenOnSelect>
   <SlButton slot="trigger" caret>View Options</SlButton>
@@ -305,7 +305,7 @@ Menu items that expand into nested menus.
 **Components**: `SlMenu`, `SlMenuItem`
 
 ```tsx
-import { SlMenu, SlMenuItem, SlDivider } from 'shoelace-make-kit';
+import { SlMenu, SlMenuItem, SlDivider } from '@stoovles/shoelace-make-kit';
 
 <SlMenu style={{ maxWidth: '200px' }}>
   <SlMenuItem>Undo</SlMenuItem>
@@ -337,7 +337,7 @@ A row of grouped icon buttons with tooltips, suitable for editor-style toolbars.
 **Components**: `SlButtonGroup`, `SlButton`, `SlIconButton`, `SlTooltip`
 
 ```tsx
-import { SlButtonGroup, SlButton, SlTooltip } from 'shoelace-make-kit';
+import { SlButtonGroup, SlButton, SlTooltip } from '@stoovles/shoelace-make-kit';
 
 <div style={{ display: 'flex', gap: 'var(--sl-spacing-x-small)' }}>
   <SlButtonGroup label="History">
@@ -374,7 +374,7 @@ A persistent, visible message using variant-specific icons.
 **Components**: `SlAlert`, `SlIcon`
 
 ```tsx
-import { SlAlert, SlIcon } from 'shoelace-make-kit';
+import { SlAlert, SlIcon } from '@stoovles/shoelace-make-kit';
 
 <SlAlert variant="success" open>
   <SlIcon slot="icon" name="check2-circle" />
@@ -398,7 +398,7 @@ An alert the user can dismiss, with state control to optionally re-show it.
 
 ```tsx
 import { useState } from 'react';
-import { SlAlert, SlIcon } from 'shoelace-make-kit';
+import { SlAlert, SlIcon } from '@stoovles/shoelace-make-kit';
 
 function ClosableAlert() {
   const [open, setOpen] = useState(true);
@@ -420,7 +420,7 @@ A temporary notification that appears at the top of the viewport, triggered impe
 
 ```tsx
 import { useRef } from 'react';
-import { SlAlert, SlIcon, SlButton } from 'shoelace-make-kit';
+import { SlAlert, SlIcon, SlButton } from '@stoovles/shoelace-make-kit';
 
 function ToastExample() {
   const alertRef = useRef<HTMLElement>(null);
@@ -457,7 +457,7 @@ An alert that closes itself after a set duration, with an optional countdown ind
 
 ```tsx
 import { useState } from 'react';
-import { SlAlert, SlIcon, SlButton } from 'shoelace-make-kit';
+import { SlAlert, SlIcon, SlButton } from '@stoovles/shoelace-make-kit';
 
 function AutoDismiss() {
   const [open, setOpen] = useState(false);
@@ -492,7 +492,7 @@ A navigation path showing the user's location, with icon prefix on the home item
 **Components**: `SlBreadcrumb`, `SlBreadcrumbItem`, `SlIcon`
 
 ```tsx
-import { SlBreadcrumb, SlBreadcrumbItem, SlIcon } from 'shoelace-make-kit';
+import { SlBreadcrumb, SlBreadcrumbItem, SlIcon } from '@stoovles/shoelace-make-kit';
 
 <SlBreadcrumb>
   <SlBreadcrumbItem href="/">
@@ -516,7 +516,7 @@ Sections of content navigated via tabs, with panel content linked by name.
 **Components**: `SlTabGroup`, `SlTab`, `SlTabPanel`
 
 ```tsx
-import { SlTabGroup, SlTab, SlTabPanel } from 'shoelace-make-kit';
+import { SlTabGroup, SlTab, SlTabPanel } from '@stoovles/shoelace-make-kit';
 
 <SlTabGroup>
   <SlTab slot="nav" panel="overview">Overview</SlTab>
@@ -541,7 +541,7 @@ A hierarchical tree with custom expand/collapse icons, suitable for file browser
 **Components**: `SlTree`, `SlTreeItem`, `SlIcon`
 
 ```tsx
-import { SlTree, SlTreeItem, SlIcon } from 'shoelace-make-kit';
+import { SlTree, SlTreeItem, SlIcon } from '@stoovles/shoelace-make-kit';
 
 <SlTree>
   <SlTreeItem expanded>
@@ -577,7 +577,7 @@ A text input with real-time value tracking via React state.
 
 ```tsx
 import { useState } from 'react';
-import { SlInput } from 'shoelace-make-kit';
+import { SlInput } from '@stoovles/shoelace-make-kit';
 
 function ControlledInput() {
   const [value, setValue] = useState('');
@@ -608,7 +608,7 @@ A select dropdown with options organized into labeled groups.
 **Components**: `SlSelect`, `SlOption`, `SlDivider`
 
 ```tsx
-import { SlSelect, SlOption, SlDivider } from 'shoelace-make-kit';
+import { SlSelect, SlOption, SlDivider } from '@stoovles/shoelace-make-kit';
 
 <SlSelect label="Food" placeholder="Choose a food">
   <small>Fruits</small>
@@ -631,7 +631,7 @@ A set of mutually exclusive options displayed as toggle buttons with icons.
 
 ```tsx
 import { useState } from 'react';
-import { SlRadioGroup, SlRadioButton } from 'shoelace-make-kit';
+import { SlRadioGroup, SlRadioButton } from '@stoovles/shoelace-make-kit';
 
 function ViewToggle() {
   const [view, setView] = useState('list');
@@ -666,7 +666,7 @@ A card-based form with stacked controls and action buttons in the footer. This p
 **Components**: `SlCard`, `SlInput`, `SlTextarea`, `SlSelect`, `SlOption`, `SlCheckbox`, `SlButton`
 
 ```tsx
-import { SlCard, SlInput, SlTextarea, SlSelect, SlOption, SlCheckbox, SlButton } from 'shoelace-make-kit';
+import { SlCard, SlInput, SlTextarea, SlSelect, SlOption, SlCheckbox, SlButton } from '@stoovles/shoelace-make-kit';
 
 <SlCard style={{ maxWidth: '500px' }}>
   <div slot="header"><strong>Create Account</strong></div>

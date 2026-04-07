@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import {
   SlInput, SlTextarea, SlRange, SlColorPicker,
-} from 'shoelace-make-kit';
+} from '@stoovles/shoelace-make-kit';
 
 const sizes = ['small', 'medium', 'large'] as const;
 const inputTypes = ['email', 'number', 'date', 'tel', 'url'] as const;

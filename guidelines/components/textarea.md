@@ -5,7 +5,7 @@
 ## Import
 
 ```tsx
-import { SlTextarea } from 'shoelace-make-kit';
+import { SlTextarea } from '@stoovles/shoelace-make-kit';
 ```
 
 ## Props

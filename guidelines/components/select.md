@@ -7,7 +7,7 @@ Use `SlSelect` when the user must choose from a predefined set of options. Use `
 ## Import
 
 ```tsx
-import { SlSelect, SlOption } from 'shoelace-make-kit';
+import { SlSelect, SlOption } from '@stoovles/shoelace-make-kit';
 ```
 
 ## SlSelect props

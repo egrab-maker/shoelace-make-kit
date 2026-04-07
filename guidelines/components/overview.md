@@ -1,9 +1,9 @@
 # Component Catalog
 
-All components are imported from `shoelace-make-kit`:
+All components are imported from `@stoovles/shoelace-make-kit`:
 
 ```tsx
-import { SlButton, SlInput, SlSelect, SlOption, SlDialog, SlCard } from 'shoelace-make-kit';
+import { SlButton, SlInput, SlSelect, SlOption, SlDialog, SlCard } from '@stoovles/shoelace-make-kit';
 ```
 
 ## Available Components

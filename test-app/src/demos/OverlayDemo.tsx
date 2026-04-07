@@ -2,7 +2,7 @@ import { useState } from 'react';
 import {
   SlDialog, SlDrawer, SlDropdown, SlTooltip, SlButton,
   SlMenu, SlMenuItem, SlDivider,
-} from 'shoelace-make-kit';
+} from '@stoovles/shoelace-make-kit';
 
 type DrawerPlacement = 'start' | 'end' | 'top' | 'bottom';
 
