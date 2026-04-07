@@ -4,3 +4,4 @@ test-app/node_modules/
 test-app/dist/
 *.tsbuildinfo
 .DS_Store
+.npmrc
