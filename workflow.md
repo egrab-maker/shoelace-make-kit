@@ -321,7 +321,7 @@ Guidelines are markdown files that teach Figma Make's AI how to use your package
 
 ```
 guidelines/
-├── overview.md           # Package name, import patterns, reading order
+├── Guidelines.md         # Package name, import patterns, reading order (Make kit entry point)
 ├── setup.md              # Required setup (theme, icons)
 ├── styling.md            # Shadow DOM constraints, how to customize
 ├── tokens.md             # Design token reference (colors, spacing, typography)

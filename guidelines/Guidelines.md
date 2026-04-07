@@ -8,10 +8,11 @@
 
 **Read before writing any code:**
 
-1. This file (`overview.md`) — what the package is, import rules
+1. This file (`Guidelines.md`) — what the package is, import rules
 2. `setup.md` — required theme and icon setup
 3. `styling.md` — how to style components (Shadow DOM constraints)
-4. `components/overview.md` — full component catalog and decision trees
+4. `patterns.md` — composition patterns showing how components fit together
+5. `components/overview.md` — full component catalog and decision trees
 
 **Read on demand:**
 

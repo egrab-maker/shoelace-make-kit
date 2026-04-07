@@ -21,7 +21,7 @@ shoelace-make-kit/
 │   ├── index.ts          # Barrel export for all components
 │   └── setup.ts          # Theme + icon CDN setup (side-effect import)
 ├── guidelines/           # Markdown guidelines for Figma Make's AI
-│   ├── overview.md       # Package overview and reading order
+│   ├── Guidelines.md     # Package overview and reading order (Make kit entry point)
 │   ├── setup.md          # Theme and dark mode setup
 │   ├── styling.md        # Shadow DOM and styling constraints
 │   ├── tokens.md         # Design token reference
