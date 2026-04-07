@@ -1,5 +1,5 @@
 {
-  "name": "shoelace-make-kit",
+  "name": "@stoovles/shoelace-make-kit",
   "version": "0.1.0",
   "type": "module",
   "main": "./dist/index.js",
